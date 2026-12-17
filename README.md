@@ -18,9 +18,15 @@ My first networking project using Python
 
 ```bash
 python main.py
+
 ## Usage
 
 1. Enter your IP Address.
 2. Enter your Subnet Mask.
 3. View the Network Information.
 4. Choose whether to calculate another network.
+
+## Requirements
+
+- Python 3.x
+- ipaddress library
